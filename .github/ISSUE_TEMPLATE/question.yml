@@ -8,7 +8,7 @@ body:
         Check these first, they answer most questions with less typing than an issue:
         the [README configuration reference](https://github.com/FatMii/nacos-web-config#configuration-reference),
         the gateway and front-end wiring sections of the same file, and the
-        [site FAQ](https://fatmii.github.io/nacos-web-config/).
+        [site FAQ](https://nacos.fatmii.com/).
   - type: textarea
     id: question
     attributes:

@@ -7,7 +7,7 @@
 <p align="center"><a href="./README.zh-CN.md">中文</a></p>
 
 <p align="center">
-  <a href="https://fatmii.github.io/nacos-web-config/"><img alt="Website" src="https://img.shields.io/badge/website-live-0A7EA4?logo=githubpages&logoColor=white"></a>
+  <a href="https://nacos.fatmii.com/"><img alt="Website" src="https://img.shields.io/badge/website-live-0A7EA4?logo=githubpages&logoColor=white"></a>
   &nbsp;
   <a href="https://github.com/FatMii/nacos-web-config/actions/workflows/verify.yml"><img alt="CI" src="https://github.com/FatMii/nacos-web-config/actions/workflows/verify.yml/badge.svg"></a>
   &nbsp;
@@ -25,15 +25,15 @@
 > **0.2.0** is on Maven Central and npm. The quick start below installs from those registries.
 
 <p align="center">
-  <a href="https://fatmii.github.io/nacos-web-config/architecture/pipeline.html">
+  <a href="https://nacos.fatmii.com/architecture/pipeline.html">
     <img src="./website/architecture/pipeline.png" alt="Pipeline: Nacos → Spring Boot Starter → same-origin SSE → Browser SDK → Page" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://fatmii.github.io/nacos-web-config/architecture/pipeline.html"><strong>Open the interactive architecture diagram</strong></a>
+  <a href="https://nacos.fatmii.com/architecture/pipeline.html"><strong>Open the interactive architecture diagram</strong></a>
   ·
-  <a href="https://fatmii.github.io/nacos-web-config/en/#architecture">Embedded on the site</a>
+  <a href="https://nacos.fatmii.com/en/#architecture">Embedded on the site</a>
 </p>
 
 <p align="center">

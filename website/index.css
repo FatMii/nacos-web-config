@@ -207,7 +207,7 @@ code {
 .demo-reel {
   margin: 0;
   overflow: hidden;
-  background: var(--surface);
+  background: var(--surface) url("./media/live-push-poster.webp") top center / 100% auto no-repeat;
   border: 1px solid var(--line);
   border-radius: 16px;
   box-shadow: 0 28px 70px var(--shadow-strong);
